@@ -116,3 +116,6 @@ def predict(request: PredictionRequest) -> dict[str, Any]:
     except (FileNotFoundError, RuntimeError) as exc:
         raise HTTPException(status_code=503, detail=str(exc)) from exc
     return {"predicted_price": price, "currency": "INR"}
+
+
+
