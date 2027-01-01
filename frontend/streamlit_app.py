@@ -4,10 +4,12 @@ from __future__ import annotations
 
 import os
 from typing import Any
+from dotenv import load_dotenv
 
 import requests
 import streamlit as st
 
+load_dotenv()
 API_URL = os.getenv("CAR_API_URL", "http://127.0.0.1:8000").rstrip("/")
 TIMEOUT_SECONDS = 20
 
